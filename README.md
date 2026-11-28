@@ -554,3 +554,10 @@ See [blueprints/SPECx.md](blueprints/SPECx.md) for the specification and impleme
 Apache-2.0. See [LICENSE](LICENSE).
 
 PgQue includes code derived from [PgQ](https://github.com/pgq/pgq) (ISC license, Marko Kreen / Skype Technologies OU). See [NOTICE](NOTICE).
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
